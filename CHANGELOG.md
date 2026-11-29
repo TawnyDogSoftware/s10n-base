@@ -189,9 +189,9 @@ Finished afterwards (plan 012), each with what it means for a project made from 
 - **Auth requests have the RPC transport's deadline.** A sign-in, sign-out, password reset or passkey request whose answer does not complete within 30 seconds, headers and body, ends as a `NetworkError`, so the screen re-reads the state as it does for any lost answer; before, a body that stalled left the action pending for good. `lostAnswerFetch` takes the deadline as an optional third argument.
 - **The lifetime stays written by hand** in the emails, the screens and the docs (plan 011, F63, settled this way). A test fails when any of them, the docs included, states another lifetime than the constant.
 
-### Changed: CI runs on Blacksmith runners
+### Changed: CI picks its runner from the `CI_RUNNER` variable
 
-All six workflow jobs (CI's five and the daily dependency update) use `runs-on: blacksmith-4vcpu-ubuntu-2404` instead of GitHub's `ubuntu-24.04`. A project made from the base must have the Blacksmith GitHub App installed for its organisation, or change each `runs-on` to a runner it has; until then its jobs stay queued ([docs/new-project.md](docs/new-project.md)).
+All six workflow jobs (CI's five and the daily dependency update) read the repository variable `CI_RUNNER` for their `runs-on`: the runner labels as JSON, such as `["self-hosted","workbox"]`. When it is unset, as in a project made from the base, they use GitHub's `ubuntu-24.04`, so a new copy's CI works without any runner of its own. A pull request from a fork always uses `ubuntu-24.04`, so code from a fork never runs on a self-hosted runner. The base itself runs on TawnyDogSoftware's self-hosted runners; the jobs, their steps and their checks are unchanged. _For a project:_ copy the `runs-on` line into each job and set `CI_RUNNER` if you have runners of your own ([docs/new-project.md](docs/new-project.md)).
 
 ### Changed: the daily update moves a package that follows another
 

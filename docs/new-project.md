@@ -12,7 +12,7 @@ Write down the base commit you started from (the template's `main` at the time).
 
 A template copies files, including the workflows, but not secrets, settings, branch protection or labels. Steps 4 and 9 cover what that leaves out.
 
-**The workflows run on Blacksmith runners** (`runs-on: blacksmith-4vcpu-ubuntu-2404` in `.github/workflows/ci.yml` and `dependency-updates.yml`). Until the Blacksmith GitHub App is installed for the new repository's organisation, every job waits for a runner that never comes. Install it, or change each `runs-on` to a runner you have, such as GitHub's `ubuntu-24.04`; nothing else in the workflows depends on the runner.
+**The workflows run on GitHub's `ubuntu-24.04` runners** until you choose others. Every job's `runs-on` reads the repository variable `CI_RUNNER`: unset, as in a new copy, jobs use `ubuntu-24.04` and CI works at once. To use your own runners, set it (Settings → Secrets and variables → Actions → Variables) to the labels as JSON, such as `["self-hosted","workbox"]`; nothing else in the workflows depends on the runner. A pull request from a fork always runs on `ubuntu-24.04`, never on yours, whatever the variable says.
 
 ## 2. Install and check the copy
 
