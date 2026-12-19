@@ -44,11 +44,11 @@
       "react-i18next": "^18.0.3",
       "tailwindcss": "^4.3.5",
       "tsdown": "^0.23.10",
-      "turbo": "^2.11.14",
+      "turbo": "^2.11.15",
       "typescript": "~6.0.3",
       "typescript-eslint": "^8.76.0",
       "uniwind": "^1.14.1",
-      "vite": "^8.4.2",
+      "vite": "^8.4.4",
       "vitest": "5.1.2"
     }
   },
