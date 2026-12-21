@@ -11,9 +11,9 @@
       "@better-auth/expo": "1.7.30",
       "@better-auth/passkey": "1.7.30",
       "@eslint/js": "^10.0.1",
-      "@playwright/test": "1.66.0",
+      "@playwright/test": "1.66.1",
       "@tailwindcss/vite": "^4.3.5",
-      "@tanstack/react-query": "^5.108.7",
+      "@tanstack/react-query": "^5.108.8",
       "@tanstack/react-router": "^1.171.0",
       "@testing-library/dom": "^10.4.2",
       "@testing-library/jest-dom": "^8.0.0",
@@ -34,7 +34,7 @@
       "i18next": "^27.2.12",
       "jsdom": "^31.3.0",
       "knip": "^6.56.2",
-      "kysely": "^0.29.9",
+      "kysely": "^0.29.10",
       "kysely-codegen": "^0.20.0",
       "oxfmt": "0.83.0",
       "oxlint": "1.98.0",
@@ -44,7 +44,7 @@
       "react-i18next": "^18.0.3",
       "tailwindcss": "^4.3.5",
       "tsdown": "^0.23.10",
-      "turbo": "^2.11.16",
+      "turbo": "^2.11.17",
       "typescript": "~6.0.3",
       "typescript-eslint": "^8.76.0",
       "uniwind": "^1.14.1",
@@ -125,7 +125,7 @@
   },
   "engines": {
     "bun": ">=1.4.5",
-    "node": ">=26.15.0"
+    "node": ">=26.15.1"
   },
   "packageManager": "bun@1.4.5"
 }
