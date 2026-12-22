@@ -8,12 +8,12 @@
     ],
     "catalog": {
       "@axe-core/playwright": "^4.14.1",
-      "@better-auth/expo": "1.7.30",
-      "@better-auth/passkey": "1.7.30",
+      "@better-auth/expo": "1.7.31",
+      "@better-auth/passkey": "1.7.31",
       "@eslint/js": "^10.0.1",
       "@playwright/test": "1.66.1",
       "@tailwindcss/vite": "^4.3.5",
-      "@tanstack/react-query": "^5.108.8",
+      "@tanstack/react-query": "^5.108.9",
       "@tanstack/react-router": "^1.171.0",
       "@testing-library/dom": "^10.4.2",
       "@testing-library/jest-dom": "^8.0.0",
@@ -24,14 +24,14 @@
       "@types/react-dom": "~19.3.0",
       "@vitejs/plugin-react": "^6.3.1",
       "@vitest/coverage-v8": "5.1.2",
-      "better-auth": "1.7.30",
+      "better-auth": "1.7.31",
       "better-call": "1.4.6",
       "dependency-cruiser": "^18.9.1",
       "effect": "4.2.1",
       "eslint": "^10.17.0",
       "eslint-plugin-i18next": "^6.1.5",
       "eslint-plugin-sonarjs": "^4.2.3",
-      "i18next": "^27.2.12",
+      "i18next": "^27.2.15",
       "jsdom": "^31.3.0",
       "knip": "^6.56.2",
       "kysely": "^0.29.10",
@@ -43,7 +43,7 @@
       "react-dom": "19.3.0",
       "react-i18next": "^18.0.3",
       "tailwindcss": "^4.3.5",
-      "tsdown": "^0.23.10",
+      "tsdown": "^0.23.11",
       "turbo": "^2.11.17",
       "typescript": "~6.0.3",
       "typescript-eslint": "^8.76.0",
@@ -124,8 +124,8 @@
     "minimatch": "^11.0.8"
   },
   "engines": {
-    "bun": ">=1.4.5",
+    "bun": ">=1.5.0",
     "node": ">=26.15.1"
   },
-  "packageManager": "bun@1.4.5"
+  "packageManager": "bun@1.5.0"
 }
