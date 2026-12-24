@@ -31,7 +31,7 @@
       "eslint": "^10.17.0",
       "eslint-plugin-i18next": "^6.1.5",
       "eslint-plugin-sonarjs": "^4.2.3",
-      "i18next": "^27.2.15",
+      "i18next": "^27.2.16",
       "jsdom": "^31.3.0",
       "knip": "^6.57.0",
       "kysely": "^0.29.10",
