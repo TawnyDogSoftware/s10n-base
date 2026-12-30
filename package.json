@@ -43,7 +43,7 @@
       "react-dom": "19.3.0",
       "react-i18next": "^18.0.5",
       "tailwindcss": "^4.3.5",
-      "tsdown": "^0.23.12",
+      "tsdown": "^0.23.13",
       "turbo": "^2.11.17",
       "typescript": "~6.0.3",
       "typescript-eslint": "^8.77.0",
