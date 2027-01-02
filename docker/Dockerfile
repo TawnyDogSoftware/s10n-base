@@ -11,11 +11,11 @@
 # (scripts/version-sources.test.ts checks); the daily dependency update moves both tags and
 # their digests with them, and Dependabot refreshes the digests of these tags.
 
-FROM oven/bun:1.4.5-slim@sha256:b780593f3e10918cbdaec3d5a08d52224b9198069a65eb47812085c2ec007643 AS bun
+FROM oven/bun:1.5.0-slim@sha256:87bb0c95059d336a4f0eeb75385e4035a6027e7323ac0d91587c2fa83e44123d AS bun
 
-FROM node:26.13.1-trixie-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5 AS toolchain
+FROM node:26.15.1-trixie-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e AS toolchain
 COPY --from=bun /usr/local/bin/bun /usr/local/bin/bun
-RUN test "$(node --version)" = "v26.13.1" && test "$(bun --version)" = "1.4.5"
+RUN test "$(node --version)" = "v26.15.1" && test "$(bun --version)" = "1.5.0"
 WORKDIR /build
 # Manifests and the lockfile only, so the install layers stay cached until they change. The
 # mobile app is left out: a frozen install accepts a checkout without a workspace nothing else
@@ -51,7 +51,7 @@ RUN test -f apps/server/dist/bin.mjs \
 COPY scripts/container/bundle-imports.ts scripts/container/bundle-imports.main.ts scripts/container/runtime-dependencies.ts scripts/container/
 RUN bun scripts/container/bundle-imports.main.ts apps/server/dist apps/server/package.json
 
-FROM node:26.13.1-trixie-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5 AS runtime
+FROM node:26.15.1-trixie-slim@sha256:a74d637856659a6f5bb7e8e815a0c9c0be1901711ae0d0279c1e8a53e8d0c27e AS runtime
 # The image runs one program with node; package managers have no use in it.
 RUN rm -rf /usr/local/lib/node_modules /usr/local/bin/npm /usr/local/bin/npx \
   /usr/local/bin/yarn /usr/local/bin/yarnpkg /usr/local/bin/corepack /opt/yarn-* \
